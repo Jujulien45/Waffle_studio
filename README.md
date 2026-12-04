@@ -52,4 +52,3 @@ P for the t pause menu
 - Thanks again, [Louvain-Li-Nux](https://louvain-li-nux.itch.io/), the jam was so mutch fun.
 - The creators of [Eggspress](https://nitramnibus.itch.io/eggspress) they helped us build our project durring the jam, [nitramnibus](https://nitramnibus.itch.io/) and [Hakibara](https://hakibara.itch.io/).
 - all jam participants, thanks, all the games submited were really cool you can check them out here [Louvain Li Nux game jam 2026](https://itch.io/jam/louvain-li-nux-game-jam-2027).
-... credits comming soon
