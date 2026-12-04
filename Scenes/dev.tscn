@@ -1,10 +1,10 @@
-[gd_scene load_steps=10 format=3 uid="uid://bkxx64rjjt2ns"]
+[gd_scene format=3 uid="uid://bkxx64rjjt2ns"]
 
-[ext_resource type="PackedScene" uid="uid://b5bwbeu1y1ydi" path="res://player.tscn" id="1_0g12c"]
-[ext_resource type="PackedScene" uid="uid://pu6efshxol71" path="res://rabbit_model.tscn" id="5_gamoy"]
-[ext_resource type="PackedScene" uid="uid://c46177kxv8076" path="res://breakable_floor.tscn" id="5_ofiah"]
-[ext_resource type="PackedScene" uid="uid://bkru8ife5aq0y" path="res://chicken.tscn" id="5_p4ujc"]
-[ext_resource type="PackedScene" uid="uid://bb2wr3t8rmw4g" path="res://crate.tscn" id="19_3m4xw"]
+[ext_resource type="PackedScene" uid="uid://b5bwbeu1y1ydi" path="res://Scenes/player.tscn" id="1_0g12c"]
+[ext_resource type="PackedScene" uid="uid://pu6efshxol71" path="res://Scenes/rabbit_model.tscn" id="5_gamoy"]
+[ext_resource type="PackedScene" uid="uid://c46177kxv8076" path="res://Scenes/breakable_floor.tscn" id="5_ofiah"]
+[ext_resource type="PackedScene" uid="uid://bkru8ife5aq0y" path="res://Scenes/chicken.tscn" id="5_p4ujc"]
+[ext_resource type="PackedScene" uid="uid://bb2wr3t8rmw4g" path="res://Scenes/crate.tscn" id="19_3m4xw"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fkxo1"]
 

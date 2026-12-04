@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://biasbeaubjat4"]
 
-[ext_resource type="PackedScene" uid="uid://b85ygv6vy3hrj" path="res://speedRunToggle.tscn" id="1_tvw2b"]
+[ext_resource type="PackedScene" uid="uid://b85ygv6vy3hrj" path="res://Scenes/speedRunToggle.tscn" id="1_tvw2b"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_6vp4k"]
 font_size = 50

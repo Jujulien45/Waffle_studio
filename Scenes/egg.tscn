@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://c2fov4iutnqbg"]
+[gd_scene format=3 uid="uid://c2fov4iutnqbg"]
 
-[ext_resource type="Script" uid="uid://dqr0ht42idj3h" path="res://Egg.gd" id="1_60cwx"]
+[ext_resource type="Script" uid="uid://dqr0ht42idj3h" path="res://Scripts/Egg.gd" id="1_60cwx"]
 [ext_resource type="ArrayMesh" uid="uid://x73j8scnd1wi" path="res://assets/egg.obj" id="2_60cwx"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7piv4"]

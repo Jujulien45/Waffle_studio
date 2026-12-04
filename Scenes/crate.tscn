@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://bb2wr3t8rmw4g"]
+[gd_scene format=3 uid="uid://bb2wr3t8rmw4g"]
 
-[ext_resource type="Script" uid="uid://1d2jpjsavhjf" path="res://crate.gd" id="1_uep05"]
+[ext_resource type="Script" uid="uid://1d2jpjsavhjf" path="res://Scripts/crate.gd" id="1_uep05"]
 [ext_resource type="PackedScene" uid="uid://dwspmk3atco16" path="res://assets/assets7/Grimnir_Low-Poly-Farm-Assets_Vol1_1.0/Models/GLB Format/Prop_Crate_Box_01.glb" id="2_mo0jf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mo0jf"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b2we34x8nngnl"]
 
-[ext_resource type="Script" uid="uid://bbp1il4kn4ohq" path="res://chick.gd" id="1_p42ce"]
+[ext_resource type="Script" uid="uid://bbp1il4kn4ohq" path="res://Scripts/chick.gd" id="1_p42ce"]
 [ext_resource type="AudioStream" uid="uid://852saishs43e" path="res://assets/sfx/voicelines/poulet/poulet.01.poulet1.wav" id="2_60y4l"]
 [ext_resource type="PackedScene" uid="uid://07pfosgp7o3g" path="res://assets/assets1/ChickenBrown.fbx" id="2_p42ce"]
 [ext_resource type="AudioStream" uid="uid://b3oqn4flwsqm0" path="res://assets/sfx/voicelines/poulet/poulet.02.poulet2.wav" id="3_ujonq"]

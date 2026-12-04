@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dva0smbnbxol1"
 path.s3tc="res://.godot/imported/Texture Map.png-953da39dd9916fbd278e3f92036dccdb.s3tc.ctex"
+path.etc2="res://.godot/imported/Texture Map.png-953da39dd9916fbd278e3f92036dccdb.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets7/Grimnir_Low-Poly-Farm-Assets_Vol1_1.0/Models/FBX Format (Unity)/Textures/Texture Map.png"
-dest_files=["res://.godot/imported/Texture Map.png-953da39dd9916fbd278e3f92036dccdb.s3tc.ctex"]
+dest_files=["res://.godot/imported/Texture Map.png-953da39dd9916fbd278e3f92036dccdb.s3tc.ctex", "res://.godot/imported/Texture Map.png-953da39dd9916fbd278e3f92036dccdb.etc2.ctex"]
 
 [params]
 

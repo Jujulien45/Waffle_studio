@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://c46177kxv8076"]
+[gd_scene format=3 uid="uid://c46177kxv8076"]
 
-[ext_resource type="Script" uid="uid://dr16mgevgc4bm" path="res://breakable_floor.gd" id="1_os7hb"]
+[ext_resource type="Script" uid="uid://dr16mgevgc4bm" path="res://Scripts/breakable_floor.gd" id="1_os7hb"]
 [ext_resource type="PackedScene" uid="uid://c6wmk8s2e4q8c" path="res://assets/assets7/Grimnir_Low-Poly-Farm-Assets_Vol1_1.0/Models/GLB Format/Prop_Plank_01.glb" id="2_tm576"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tm576"]

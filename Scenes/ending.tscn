@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://h80a4rvqlm01"]
 
-[ext_resource type="Script" uid="uid://dm84owpqvvv77" path="res://ending.gd" id="1_fsb5k"]
-[ext_resource type="AudioStream" uid="uid://fnmu2m3vk143" path="res://assets/end.wav" id="2_4jooh"]
-[ext_resource type="Texture2D" uid="uid://ckyseuxucg1gt" path="res://assets/pictures/poulegie.png" id="3_4jooh"]
-[ext_resource type="Texture2D" uid="uid://cm832mx38sre5" path="res://assets/pictures/black_screen.png" id="3_iggq8"]
+[ext_resource type="Script" uid="uid://dm84owpqvvv77" path="res://Scripts/ending.gd" id="1_bxiex"]
+[ext_resource type="AudioStream" uid="uid://fnmu2m3vk143" path="res://assets/end.wav" id="2_ib4ol"]
+[ext_resource type="Texture2D" uid="uid://ckyseuxucg1gt" path="res://assets/pictures/poulegie.png" id="3_bfdlc"]
+[ext_resource type="Texture2D" uid="uid://cm832mx38sre5" path="res://assets/pictures/black_screen.png" id="4_8w7g3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4jooh"]
 font_size = 100
@@ -11,17 +11,17 @@ font_size = 100
 [node name="ending" type="Control" unique_id=189829165]
 layout_mode = 3
 anchors_preset = 0
-script = ExtResource("1_fsb5k")
+script = ExtResource("1_bxiex")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=740270451]
 position = Vector2(592, 243)
-stream = ExtResource("2_4jooh")
+stream = ExtResource("2_ib4ol")
 
 [node name="ending_picture" type="TextureRect" parent="." unique_id=1668539979]
 layout_mode = 0
 offset_right = 1952.0
 offset_bottom = 1077.0
-texture = ExtResource("3_4jooh")
+texture = ExtResource("3_bfdlc")
 
 [node name="black" type="TextureRect" parent="." unique_id=643371578]
 layout_mode = 0
@@ -31,7 +31,7 @@ offset_right = 5396.0
 offset_bottom = 3384.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-texture = ExtResource("3_iggq8")
+texture = ExtResource("4_8w7g3")
 
 [node name="Label" type="Label" parent="." unique_id=891480676]
 layout_mode = 0

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6ntoukbhnxjy"]
 
-[ext_resource type="Script" uid="uid://bbp1il4kn4ohq" path="res://chick.gd" id="1_2hhta"]
-[ext_resource type="PackedScene" uid="uid://bp62pghx5uxar" path="res://vraipouleanime.tscn" id="2_6usit"]
+[ext_resource type="Script" uid="uid://bbp1il4kn4ohq" path="res://Scripts/chick.gd" id="1_2hhta"]
+[ext_resource type="PackedScene" uid="uid://bp62pghx5uxar" path="res://Scenes/vraipouleanime.tscn" id="2_6usit"]
 [ext_resource type="AudioStream" uid="uid://5usehanu1bkj" path="res://assets/sfx/voicelines/poules/poule.01.poule1.wav" id="2_p4m3y"]
 [ext_resource type="AudioStream" uid="uid://drat57i3h5tcj" path="res://assets/sfx/voicelines/poules/poule.02.poule2.wav" id="3_yiv8c"]
 [ext_resource type="AudioStream" uid="uid://c7iy7n36v2kb7" path="res://assets/sfx/voicelines/poules/poule.03.poule3.wav" id="4_7wi2c"]

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://drgdohiw3xi1s"
 path.s3tc="res://.godot/imported/Texture Map.png-ed3cd14ae0923afd4e31465fcff530d6.s3tc.ctex"
+path.etc2="res://.godot/imported/Texture Map.png-ed3cd14ae0923afd4e31465fcff530d6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets7/Grimnir_Low-Poly-Farm-Assets_Vol1_1.0/Models/GLB Format/Textures/Texture Map.png"
-dest_files=["res://.godot/imported/Texture Map.png-ed3cd14ae0923afd4e31465fcff530d6.s3tc.ctex"]
+dest_files=["res://.godot/imported/Texture Map.png-ed3cd14ae0923afd4e31465fcff530d6.s3tc.ctex", "res://.godot/imported/Texture Map.png-ed3cd14ae0923afd4e31465fcff530d6.etc2.ctex"]
 
 [params]
 

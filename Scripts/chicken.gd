@@ -1,8 +1,8 @@
 @tool
 extends Node3D
 
-var chick_scene = preload("res://Chick.tscn")
-var male_chick = preload("res://male_chick.tscn")
+var chick_scene = preload("res://Scenes/Chick.tscn")
+var male_chick = preload("res://Scenes/male_chick.tscn")
 
 
 func _ready() -> void:

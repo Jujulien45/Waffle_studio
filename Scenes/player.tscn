@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5bwbeu1y1ydi"]
 
-[ext_resource type="Script" uid="uid://bruuuhkkk5ulm" path="res://player.gd" id="1_606se"]
+[ext_resource type="Script" uid="uid://bruuuhkkk5ulm" path="res://Scripts/player.gd" id="1_606se"]
 [ext_resource type="AudioStream" uid="uid://bwo6q6iju7jbs" path="res://RandomizerStream/pickup.tres" id="3_op7ga"]
 [ext_resource type="AudioStream" uid="uid://dnxlxaj124qei" path="res://assets/sfx/dragon-studio-pop-402324.mp3" id="4_q13i1"]
 [ext_resource type="AudioStream" uid="uid://6ni6nfdi8o8t" path="res://assets/sfx/oeuf.mp3" id="5_pylmc"]
@@ -15,7 +15,7 @@
 [ext_resource type="AudioStream" uid="uid://dhbd3pdrcddh6" path="res://assets/sfx/voicelines/coq/coqVL.11.coq11.wav" id="14_2wuci"]
 [ext_resource type="AudioStream" uid="uid://byqxmhdwjvs1t" path="res://assets/sfx/voicelines/coq/coqVL.12.coq12.wav" id="15_iruf7"]
 [ext_resource type="PackedScene" uid="uid://07pfosgp7o3g" path="res://assets/assets1/ChickenBrown.fbx" id="16_op7ga"]
-[ext_resource type="PackedScene" uid="uid://biasbeaubjat4" path="res://player_hud.tscn" id="16_u1c27"]
+[ext_resource type="PackedScene" uid="uid://biasbeaubjat4" path="res://Scenes/player_hud.tscn" id="16_u1c27"]
 [ext_resource type="AudioStream" uid="uid://dw374ykwxanq8" path="res://assets/sfx/voicelines/coq/coqVL.10.coq10.wav" id="17_op7ga"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_0g12c"]

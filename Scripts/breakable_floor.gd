@@ -1,6 +1,6 @@
 extends StaticBody3D
 
-const floor_eplosion_scene = preload("res://floor_explosion.tscn")
+const floor_eplosion_scene = preload("res://Scenes/floor_explosion.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.

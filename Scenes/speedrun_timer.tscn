@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://refawi5sxvxj"]
 
-[ext_resource type="Script" uid="uid://57bxrers74e2" path="res://speedrun_timer.gd" id="1_ubcmd"]
+[ext_resource type="Script" uid="uid://57bxrers74e2" path="res://Scripts/speedrun_timer.gd" id="1_pyk7o"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_274va"]
 font_size = 60
@@ -16,7 +16,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_ubcmd")
+script = ExtResource("1_pyk7o")
 
 [node name="time" type="Label" parent="." unique_id=977561376]
 z_index = 1

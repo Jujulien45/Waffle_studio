@@ -3,16 +3,17 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://by7mo7x6lpgmu"
-path.s3tc="res://.godot/imported/Poolrooms-4.jpg-326cc49cd16fcbc1220ecaa9740b4a8e.s3tc.ctex"
+path.s3tc="res://.godot/imported/Poolrooms-4.jpg-3e5b11a0334bfb1dd038e21f484f2a14.s3tc.ctex"
+path.etc2="res://.godot/imported/Poolrooms-4.jpg-3e5b11a0334bfb1dd038e21f484f2a14.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
-source_file="res://Poolrooms-4.jpg"
-dest_files=["res://.godot/imported/Poolrooms-4.jpg-326cc49cd16fcbc1220ecaa9740b4a8e.s3tc.ctex"]
+source_file="res://assets/pictures/Poolrooms-4.jpg"
+dest_files=["res://.godot/imported/Poolrooms-4.jpg-3e5b11a0334bfb1dd038e21f484f2a14.s3tc.ctex", "res://.godot/imported/Poolrooms-4.jpg-3e5b11a0334bfb1dd038e21f484f2a14.etc2.ctex"]
 
 [params]
 

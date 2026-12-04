@@ -1,6 +1,6 @@
-[gd_scene load_steps=7 format=3 uid="uid://blyb4kxkbjjqd"]
+[gd_scene format=3 uid="uid://blyb4kxkbjjqd"]
 
-[ext_resource type="Script" uid="uid://cv6wfyf0o68pk" path="res://floor_explosion.gd" id="1_ujqin"]
+[ext_resource type="Script" uid="uid://cv6wfyf0o68pk" path="res://Scripts/floor_explosion.gd" id="1_ujqin"]
 
 [sub_resource type="Curve" id="Curve_0ecxc"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.7983651, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]

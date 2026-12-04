@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b85ygv6vy3hrj"]
 
-[ext_resource type="Script" uid="uid://ccdbcxcdwd17k" path="res://speed_run_toggle.gd" id="1_dooeg"]
+[ext_resource type="Script" uid="uid://ccdbcxcdwd17k" path="res://Scripts/speed_run_toggle.gd" id="1_dooeg"]
 
 [node name="CheckButton" type="CheckButton" unique_id=129606034]
 offset_left = 87.0

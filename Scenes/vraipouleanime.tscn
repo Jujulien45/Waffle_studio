@@ -1,7 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://bp62pghx5uxar"]
+[gd_scene format=3 uid="uid://bp62pghx5uxar"]
 
 [ext_resource type="PackedScene" uid="uid://cdkn6bgmsod6m" path="res://assets/assets5/low-poly-animals-free/addons/low_poly_animals/models/chicken_model.glb" id="1_uewyr"]
-[ext_resource type="Script" uid="uid://c61qevr0jte8e" path="res://vraipouleanime.gd" id="2_52y6y"]
+[ext_resource type="Script" uid="uid://c61qevr0jte8e" path="res://Scripts/vraipouleanime.gd" id="2_52y6y"]
 [ext_resource type="Texture2D" uid="uid://cvdau7imbm3xa" path="res://assets/assets5/low-poly-animals-free/addons/low_poly_animals/atlas.png" id="2_h8k0j"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52y6y"]

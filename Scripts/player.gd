@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-var egg = preload("res://egg.tscn")
+var egg = preload("res://Scenes/egg.tscn")
 
 const ACELERATION = 5
 const DASH_ACCEL =  20

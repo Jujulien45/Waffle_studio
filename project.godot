@@ -25,7 +25,7 @@ buses/default_bus_layout="uid://6bbxtnebjg18"
 
 [autoload]
 
-BackgroundMusic="*res://background_music.tscn"
+BackgroundMusic="*res://Scenes/background_music.tscn"
 SpeedrunTimer="*uid://refawi5sxvxj"
 
 [display]
@@ -81,6 +81,7 @@ ui_down={
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
 lights_and_shadows/directional_shadow/size=16384
 lights_and_shadows/directional_shadow/soft_shadow_filter_quality=4
 lights_and_shadows/directional_shadow/soft_shadow_filter_quality.mobile=1

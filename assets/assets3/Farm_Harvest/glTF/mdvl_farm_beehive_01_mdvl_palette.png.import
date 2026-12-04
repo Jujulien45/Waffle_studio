@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://67q4mhqcpfbf"
 path.s3tc="res://.godot/imported/mdvl_farm_beehive_01_mdvl_palette.png-1825628574920a1eaf6d96fffbf1ddaf.s3tc.ctex"
+path.etc2="res://.godot/imported/mdvl_farm_beehive_01_mdvl_palette.png-1825628574920a1eaf6d96fffbf1ddaf.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets3/Farm_Harvest/glTF/mdvl_farm_beehive_01_mdvl_palette.png"
-dest_files=["res://.godot/imported/mdvl_farm_beehive_01_mdvl_palette.png-1825628574920a1eaf6d96fffbf1ddaf.s3tc.ctex"]
+dest_files=["res://.godot/imported/mdvl_farm_beehive_01_mdvl_palette.png-1825628574920a1eaf6d96fffbf1ddaf.s3tc.ctex", "res://.godot/imported/mdvl_farm_beehive_01_mdvl_palette.png-1825628574920a1eaf6d96fffbf1ddaf.etc2.ctex"]
 
 [params]
 

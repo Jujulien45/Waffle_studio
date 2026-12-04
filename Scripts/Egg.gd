@@ -1,6 +1,6 @@
 extends RigidBody3D
 
-const egg_eplosion_scene = preload("res://egg_explosion.tscn")
+const egg_eplosion_scene = preload("res://Scenes/egg_explosion.tscn")
 @onready var ray_cast: RayCast3D = $RayCast3D
 
 func is_on_floor() -> bool:
