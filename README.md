@@ -1,6 +1,6 @@
 # SEXY ROOSTER LOOKING FOR CHICKS IN HIS AREA !
 
-This game was made durring the (Louvain-li-Nux game jam 2026)[https://itch.io/jam/louvain-li-nux-game-jam-2027], a 24h jam. I think we got 7th place on about 12 teams total. 
+This game was made durring the [Louvain-li-Nux game jam 2026](https://itch.io/jam/louvain-li-nux-game-jam-2027), a 24h jam. I think we got 7th place on about 12 teams total. 
 We (I) choosed as a price a literal birck that I now own, it is my trophy, I'm gonna keep it for long. 
 Thanks [Louvain-Li-Nux](https://louvain-li-nux.itch.io/).
 
