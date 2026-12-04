@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _on_button_pressed() -> void:
 	$Button.queue_free()
-	$TextureRect.texture = load("res://Scenes/assets/pictures/chad.png")
+	$TextureRect.texture = load("res://assets/pictures/chad.png")
 	
 	
 func _input(event: InputEvent) -> void:
